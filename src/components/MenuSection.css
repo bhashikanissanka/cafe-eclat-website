@@ -1,0 +1,165 @@
+.menu-page {
+  padding: 100px 20px 50px;
+  background-color: #f8f5f2;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.main-title {
+  text-align: center;
+  font-size: 2.5rem;
+  color: #000000;
+  margin-bottom: 40px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Featured Section Styles */
+.featured-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  margin-bottom: 60px;
+}
+
+.featured-item {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.featured-item:hover {
+  transform: translateY(-5px);
+}
+
+.featured-item .item-image {
+  width: 100%;
+  height: 250px;
+  overflow: hidden;
+}
+
+.featured-item .item-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.featured-item .item-content {
+  padding: 20px;
+}
+
+.featured-item .item-name {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.featured-item .item-description {
+  color: #666;
+  line-height: 1.5;
+  margin-bottom: 15px;
+  font-size: 0.95rem;
+}
+
+.featured-item .item-price {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #E4B90E;
+}
+
+/* food Section Styles */
+.section-title {
+  font-size: 2rem;
+  color: #E4B90E;
+  margin-bottom: 30px;
+  text-align: center;
+  font-weight: 600;
+}
+
+.food-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.food-item {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+}
+
+.food-item:hover {
+  transform: translateY(-3px);
+}
+
+.food-item .item-image {
+  width: 100%;
+  height: 180px;
+  overflow: hidden;
+}
+
+.food-item .item-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.food-item .item-content {
+  padding: 15px;
+}
+
+.food-item .item-name {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.food-item .item-description {
+  color: #666;
+  line-height: 1.4;
+  margin-bottom: 10px;
+  font-size: 0.9rem;
+}
+
+.food-item .item-price {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #E4B90E;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .featured-section {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  
+  .food-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  
+  .main-title {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .food-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .menu-page {
+    padding: 80px 15px 30px;
+  }
+}
